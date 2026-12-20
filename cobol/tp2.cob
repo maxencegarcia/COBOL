@@ -5,8 +5,8 @@ DATA DIVISION.
 WORKING-STORAGE SECTION.
 01 WS-AGE PIC 99 VALUE 19.
 01 WS-PRENOM PIC x(99) VALUE "Maxence". 
-01 WS-MOYENNE PIC 99v99 VALUE 14.75.
-01 WS-SOLDE PIC S9(5)v99 VALUE -42.15.
+01 WS-MOYENNE PIC 99v99 VALUE 14.75. *> le 9 permet de dire qu'il y a un chiffre de 0 a 9 le V indique ou est la virgule
+01 WS-SOLDE PIC S9(5)v99 VALUE -42.15. *> le S sert a signifier le signe le 5 le nombre de chiffre avant la virgule
 01 WS-VILLE PIC x(99) VALUE "ST Claude".
 01 WS-TAILLE PIC 9v99 VALUE 1.72.
 
